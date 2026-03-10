@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inmob-premium.vercel.app/sitemap.xml
